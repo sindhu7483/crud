@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CRUD Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <h1>Local CRUD App</h1>
+    <section class="form-section">
+      <form id="item-form">
+        <label for="item-name">Item name</label>
+        <input id="item-name" name="name" placeholder="Enter a name" required />
+        <button type="submit">Add item</button>
+      </form>
+    </section>
+
+    <section class="list-section">
+      <h2>Items</h2>
+      <ul id="item-list"></ul>
+    </section>
+
+    <section class="ai-section">
+      <h2>AI Assistant</h2>
+      <p class="ai-note">Ask only about the current item database: counts, names, and list contents.</p>
+      <div id="ai-messages" class="ai-messages"></div>
+      <form id="ai-form">
+        <input id="ai-input" name="message" placeholder="Ask the AI about the database..." autocomplete="off" required />
+        <button type="submit">Ask</button>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
